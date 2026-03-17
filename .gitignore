@@ -1,0 +1,49 @@
+# OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+env/
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Data and Datasets
+/Datasets/
+data/
+*.csv
+*.tsv
+*.npz
+*.npy
+*.parquet
+*.zip
+*.tar
+*.gz
+
+# Models
+/Models/
+models/
+*.pt
+*.pth
+*.h5
+*.keras
+*.onnx
+*.weights
+*.ckpt
